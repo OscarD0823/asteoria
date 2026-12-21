@@ -1,4 +1,4 @@
-Auralis Folio 8.0.0 BETA / Auralis Scribe 3.0.0 BETA / Auralis Orbit 2.0.0 BETA / Auralis Nova 2.0.0 BETA / Auralis Nexus 2.0.0 BETA / Auralis Canvas 2.0.0 BETA / Auralis Atlas 0.4.0 BETA / Auralis Lore 2.0.0 BETA / Auralis 3.0.0 BETA
+Auralis Folio 8.0.1 BETA / Auralis Scribe 3.0.0 BETA / Auralis Orbit 2.0.0 BETA / Auralis Nova 2.0.0 BETA / Auralis Nexus 2.0.0 BETA / Auralis Canvas 2.0.0 BETA / Auralis Atlas 0.4.1 BETA / Auralis Lore 2.0.0 BETA / Auralis 3.0.2 BETA
 Copyright (C) 2026 OscarD0823 y colaboradores.
 Software libre: AGPL-3.0-or-later. Sin garantía. Licencia completa: ./LICENSE.txt
 Código propio de esta compilación: ./prisma-pdf-source.tar.gz
@@ -44,7 +44,7 @@ dictionary-pt 4.0.0 — (LGPL-3.0 OR MPL-2.0) — https://github.com/wooorm/dict
 dictionary-pt-pt 2.0.0 — (GPL-2.0 OR LGPL-2.1 OR MPL-1.1) — https://github.com/wooorm/dictionaries/tree/main/dictionaries/pt-PT
 docx 9.9.0 — MIT — git+https://github.com/dolanmiu/docx.git
 exceljs 4.4.0 — MIT — https://github.com/exceljs/exceljs.git
-fast-xml-parser 5.11.2 — MIT — git+https://github.com/NaturalIntelligence/fast-xml-parser.git
+fast-xml-parser 5.12.1 — MIT — git+https://github.com/NaturalIntelligence/fast-xml-parser.git
 fflate 0.8.3 — MIT — https://github.com/101arrowz/fflate
 franc-min 6.2.0 — MIT — https://github.com/wooorm/franc/tree/main/packages/franc-min
 hunspell-asm 4.0.2 — MIT — git+https://github.com/kwonoj/hunspell-asm.git

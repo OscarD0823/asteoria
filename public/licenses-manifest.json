@@ -3,7 +3,7 @@
   "products": {
     "pdf": {
       "name": "Auralis Folio",
-      "version": "8.0.0",
+      "version": "8.0.1",
       "channel": "beta",
       "sourceRepository": "OscarD0823/auralis-folio"
     },
@@ -39,7 +39,7 @@
     },
     "architecture": {
       "name": "Auralis Atlas",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "channel": "beta",
       "sourceRepository": "OscarD0823/auralis-atlas"
     },
@@ -51,7 +51,7 @@
     },
     "prisma": {
       "name": "Auralis",
-      "version": "3.0.0",
+      "version": "3.0.2",
       "channel": "beta",
       "sourceRepository": "OscarD0823/auralis"
     }
@@ -698,15 +698,15 @@
       ]
     },
     {
-      "name": "@isaacs/fs-minipass",
-      "version": "4.0.1",
-      "declaredLicense": "ISC",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "version": "1.1.9",
+      "declaredLicense": "BlueOak-1.0.0",
       "scope": "installed-transitive",
-      "repository": "https://github.com/npm/fs-minipass.git",
+      "repository": "git+https://github.com/isaacs/nonrecursive-glob-match.git",
       "notices": [
         {
-          "file": "third-party/@isaacs-fs-minipass-4.0.1-LICENSE",
-          "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+          "file": "third-party/@isaacs-nonrecursive-glob-match-1.1.9-LICENSE.md",
+          "sha256": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
         }
       ]
     },
@@ -2127,32 +2127,6 @@
       ]
     },
     {
-      "name": "array-buffer-byte-length",
-      "version": "1.0.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/array-buffer-byte-length.git",
-      "notices": [
-        {
-          "file": "third-party/array-buffer-byte-length-1.0.2-LICENSE",
-          "sha256": "499507afc8a14166950bd5e445a8206d0b38fab61ea54e436b8bf2fa073cd59a"
-        }
-      ]
-    },
-    {
-      "name": "arraybuffer.prototype.slice",
-      "version": "1.0.4",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/es-shims/ArrayBuffer.prototype.slice.git",
-      "notices": [
-        {
-          "file": "third-party/arraybuffer.prototype.slice-1.0.4-LICENSE",
-          "sha256": "a6c1514885935d6b699b7e6c1ab22e9312189a75a4e937d83f20749a67d0dbe7"
-        }
-      ]
-    },
-    {
       "name": "asn1js",
       "version": "3.0.10",
       "declaredLicense": "BSD-3-Clause",
@@ -2205,19 +2179,6 @@
       ]
     },
     {
-      "name": "async-function",
-      "version": "1.0.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/async-function.git",
-      "notices": [
-        {
-          "file": "third-party/async-function-1.0.0-LICENSE",
-          "sha256": "eab1e270ad6ecc6fdd64f9c149e019633fb6e59b2445002cb33d14f93092c42f"
-        }
-      ]
-    },
-    {
       "name": "asynckit",
       "version": "0.4.0",
       "declaredLicense": "MIT",
@@ -2240,19 +2201,6 @@
         {
           "file": "third-party/at-least-node-1.0.0-LICENSE",
           "sha256": "ecc042b5f1cdc6854fc00486065084bed877daa8a7fadce15ef943a550d1dff0"
-        }
-      ]
-    },
-    {
-      "name": "available-typed-arrays",
-      "version": "1.0.7",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/available-typed-arrays.git",
-      "notices": [
-        {
-          "file": "third-party/available-typed-arrays-1.0.7-LICENSE",
-          "sha256": "6d0917530cf3b3dca12c1ab7798e4d38ad0a6798ecc1bd27849a3048ba91d265"
         }
       ]
     },
@@ -2348,14 +2296,6 @@
       ]
     },
     {
-      "name": "binary",
-      "version": "0.3.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "http://github.com/substack/node-binary.git",
-      "notices": []
-    },
-    {
       "name": "bl",
       "version": "4.1.0",
       "declaredLicense": "MIT",
@@ -2365,19 +2305,6 @@
         {
           "file": "third-party/bl-4.1.0-LICENSE.md",
           "sha256": "9377db95383c8befacf05c6e465d969d756edf178487ca1344fdf3ba147c596f"
-        }
-      ]
-    },
-    {
-      "name": "bluebird",
-      "version": "3.4.7",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/petkaantonov/bluebird.git",
-      "notices": [
-        {
-          "file": "third-party/bluebird-3.4.7-LICENSE",
-          "sha256": "bd92858f2261ae179cd4c4f56aaa6fa628dee927cc33808044bd7f676198c0fc"
         }
       ]
     },
@@ -2541,27 +2468,6 @@
       ]
     },
     {
-      "name": "buffer-indexof-polyfill",
-      "version": "1.0.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/sarosia/buffer-indexof-polyfill.git",
-      "notices": [
-        {
-          "file": "third-party/buffer-indexof-polyfill-1.0.2-LICENSE",
-          "sha256": "bb0c66acc537d3d1a046b55181bd77a2fdbf6310b5b2ebd754f9415447944be3"
-        }
-      ]
-    },
-    {
-      "name": "buffers",
-      "version": "0.1.1",
-      "declaredLicense": "NOASSERTION",
-      "scope": "installed-transitive",
-      "repository": "http://github.com/substack/node-buffers.git",
-      "notices": []
-    },
-    {
       "name": "builder-util",
       "version": "26.15.3",
       "declaredLicense": "MIT",
@@ -2627,19 +2533,6 @@
       ]
     },
     {
-      "name": "call-bind",
-      "version": "1.0.9",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/call-bind.git",
-      "notices": [
-        {
-          "file": "third-party/call-bind-1.0.9-LICENSE",
-          "sha256": "39c5ec504cf6bd5cd782a7c695828e09189df79f5d94840e4f08feb97b9fd416"
-        }
-      ]
-    },
-    {
       "name": "call-bind-apply-helpers",
       "version": "1.0.2",
       "declaredLicense": "MIT",
@@ -2648,19 +2541,6 @@
       "notices": [
         {
           "file": "third-party/call-bind-apply-helpers-1.0.2-LICENSE",
-          "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
-        }
-      ]
-    },
-    {
-      "name": "call-bound",
-      "version": "1.0.4",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/call-bound.git",
-      "notices": [
-        {
-          "file": "third-party/call-bound-1.0.4-LICENSE",
           "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
         }
       ]
@@ -2677,14 +2557,6 @@
           "sha256": "fd3a263fe19ed8faa9068b43abaebafc02c77897b0c6fc09abc04bb592e5f16e"
         }
       ]
-    },
-    {
-      "name": "chainsaw",
-      "version": "0.1.0",
-      "declaredLicense": "MIT/X11",
-      "scope": "installed-transitive",
-      "repository": "http://github.com/substack/node-chainsaw.git",
-      "notices": []
     },
     {
       "name": "chalk",
@@ -2709,19 +2581,6 @@
         {
           "file": "third-party/chevrotain-6.5.0-LICENSE.txt",
           "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-        }
-      ]
-    },
-    {
-      "name": "chownr",
-      "version": "3.0.0",
-      "declaredLicense": "BlueOak-1.0.0",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/isaacs/chownr.git",
-      "notices": [
-        {
-          "file": "third-party/chownr-3.0.0-LICENSE.md",
-          "sha256": "a49c9ba464796f65b59fca3f1e6ca40912df1e859f575383223f7ec6c5baae09"
         }
       ]
     },
@@ -2998,13 +2857,13 @@
     },
     {
       "name": "cross-spawn",
-      "version": "7.0.6",
+      "version": "7.1.2",
       "declaredLicense": "MIT",
       "scope": "installed-transitive",
       "repository": "git@github.com:moxystudio/node-cross-spawn.git",
       "notices": [
         {
-          "file": "third-party/cross-spawn-7.0.6-LICENSE",
+          "file": "third-party/cross-spawn-7.1.2-LICENSE",
           "sha256": "aaa78451b6fecd1b9c4594c796c133c0e90cad100372ff8bc6de615e9ef9adf1"
         }
       ]
@@ -3019,45 +2878,6 @@
         {
           "file": "third-party/csstype-3.2.3-LICENSE",
           "sha256": "11d55bd4541c75ee7879547ac49089c489163dae49551389713c3d026cab383e"
-        }
-      ]
-    },
-    {
-      "name": "data-view-buffer",
-      "version": "1.0.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/data-view-buffer.git",
-      "notices": [
-        {
-          "file": "third-party/data-view-buffer-1.0.2-LICENSE",
-          "sha256": "b41d08bc3624d8c436fc80237d73ebb361985a67f4504bbcd703e5ca2b27254c"
-        }
-      ]
-    },
-    {
-      "name": "data-view-byte-length",
-      "version": "1.0.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/data-view-byte-length.git",
-      "notices": [
-        {
-          "file": "third-party/data-view-byte-length-1.0.2-LICENSE",
-          "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
-        }
-      ]
-    },
-    {
-      "name": "data-view-byte-offset",
-      "version": "1.0.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/data-view-byte-offset.git",
-      "notices": [
-        {
-          "file": "third-party/data-view-byte-offset-1.0.1-LICENSE",
-          "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
         }
       ]
     },
@@ -3409,13 +3229,13 @@
     },
     {
       "name": "electron",
-      "version": "44.7.0",
+      "version": "44.13.3",
       "declaredLicense": "MIT",
       "scope": "direct-tooling",
       "repository": "https://github.com/electron/electron",
       "notices": [
         {
-          "file": "third-party/electron-44.7.0-LICENSE",
+          "file": "third-party/electron-44.13.3-LICENSE",
           "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d"
         }
       ]
@@ -3571,32 +3391,6 @@
       "notices": []
     },
     {
-      "name": "es-abstract",
-      "version": "1.24.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/ljharb/es-abstract.git",
-      "notices": [
-        {
-          "file": "third-party/es-abstract-1.24.2-LICENSE",
-          "sha256": "210549bd75abec340599f291e5ecd95b9acd0d8a713543838ab42f6f462b16bc"
-        }
-      ]
-    },
-    {
-      "name": "es-abstract-get",
-      "version": "1.0.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/es-abstract-get.git",
-      "notices": [
-        {
-          "file": "third-party/es-abstract-get-1.0.0-LICENSE",
-          "sha256": "5b06b483b5c8874fd4e977fedb335067a9e8f722fd45c46ed42797af9d37fbf3"
-        }
-      ]
-    },
-    {
       "name": "es-define-property",
       "version": "1.0.1",
       "declaredLicense": "MIT",
@@ -3645,19 +3439,6 @@
         {
           "file": "third-party/es-set-tostringtag-2.1.0-LICENSE",
           "sha256": "1a3aeb1f1398bd697d57c3c585faadf59d825aca6e3162cd7eeb72ff76eb2466"
-        }
-      ]
-    },
-    {
-      "name": "es-to-primitive",
-      "version": "1.3.4",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/ljharb/es-to-primitive.git",
-      "notices": [
-        {
-          "file": "third-party/es-to-primitive-1.3.4-LICENSE",
-          "sha256": "c61652db3d2808f667b48af0a358f0d85fd07ad4a0d0b1a50882dec3b764c522"
         }
       ]
     },
@@ -3793,39 +3574,39 @@
     },
     {
       "name": "fast-uri",
-      "version": "3.1.8",
+      "version": "3.1.9",
       "declaredLicense": "BSD-3-Clause",
       "scope": "installed-transitive",
       "repository": "git+https://github.com/fastify/fast-uri.git",
       "notices": [
         {
-          "file": "third-party/fast-uri-3.1.8-LICENSE",
+          "file": "third-party/fast-uri-3.1.9-LICENSE",
           "sha256": "b010b0dfdfdb23d7396e03b82cd4621fc9bb8f95d6b0aea70b9c24e12074c786"
         }
       ]
     },
     {
       "name": "fast-xml-builder",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "declaredLicense": "MIT",
       "scope": "installed-transitive",
       "repository": "git+https://github.com/NaturalIntelligence/fast-xml-builder.git",
       "notices": [
         {
-          "file": "third-party/fast-xml-builder-1.3.1-LICENSE",
+          "file": "third-party/fast-xml-builder-1.3.2-LICENSE",
           "sha256": "8e75fc0e776c62ccadb8178ece8d3daa9ba7601fb0a49b2dfb0ea9a7a5c0aa07"
         }
       ]
     },
     {
       "name": "fast-xml-parser",
-      "version": "5.11.2",
+      "version": "5.12.1",
       "declaredLicense": "MIT",
       "scope": "direct-runtime",
       "repository": "git+https://github.com/NaturalIntelligence/fast-xml-parser.git",
       "notices": [
         {
-          "file": "third-party/fast-xml-parser-5.11.2-LICENSE",
+          "file": "third-party/fast-xml-parser-5.12.1-LICENSE",
           "sha256": "7883225d5e84a6bbb9b170c3d891b4bf6d6259cee869c86bd86381a927071745"
         }
       ]
@@ -3887,19 +3668,6 @@
         {
           "file": "third-party/flatbuffers-25.9.23-LICENSE",
           "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-        }
-      ]
-    },
-    {
-      "name": "for-each",
-      "version": "0.3.5",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "https://github.com/Raynos/for-each.git",
-      "notices": [
-        {
-          "file": "third-party/for-each-0.3.5-LICENSE",
-          "sha256": "d07913d776eef217a95d7ee3ee83577fc3c365b9c870f5a3411f785b81090614"
         }
       ]
     },
@@ -4016,32 +3784,6 @@
       ]
     },
     {
-      "name": "fs.realpath",
-      "version": "1.0.0",
-      "declaredLicense": "ISC",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/isaacs/fs.realpath.git",
-      "notices": [
-        {
-          "file": "third-party/fs.realpath-1.0.0-LICENSE",
-          "sha256": "8465b04b67f473341171b5c9c8b2c741a4a395b3f6ed58339b3a4f4db3db7472"
-        }
-      ]
-    },
-    {
-      "name": "fstream",
-      "version": "1.0.12",
-      "declaredLicense": "ISC",
-      "scope": "installed-transitive",
-      "repository": "https://github.com/npm/fstream.git",
-      "notices": [
-        {
-          "file": "third-party/fstream-1.0.12-LICENSE",
-          "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
-        }
-      ]
-    },
-    {
       "name": "function-bind",
       "version": "1.1.2",
       "declaredLicense": "MIT",
@@ -4051,45 +3793,6 @@
         {
           "file": "third-party/function-bind-1.1.2-LICENSE",
           "sha256": "773e131a7684726005a7e4688a80b4620033bc08499bc1404dd1a1eb3bca725e"
-        }
-      ]
-    },
-    {
-      "name": "function.prototype.name",
-      "version": "1.2.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/es-shims/Function.prototype.name.git",
-      "notices": [
-        {
-          "file": "third-party/function.prototype.name-1.2.0-LICENSE",
-          "sha256": "acfaf437865d82f0fa9b9cdcae8b550bed8d011adaa5b42d973191caf99f62a8"
-        }
-      ]
-    },
-    {
-      "name": "functions-have-names",
-      "version": "1.2.3",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/functions-have-names.git",
-      "notices": [
-        {
-          "file": "third-party/functions-have-names-1.2.3-LICENSE",
-          "sha256": "cfc3f455254c0af0655cc3ff46a41ed644b67599f6043346169d285bf2b3cf3b"
-        }
-      ]
-    },
-    {
-      "name": "generator-function",
-      "version": "2.0.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/TimothyGu/generator-function.git",
-      "notices": [
-        {
-          "file": "third-party/generator-function-2.0.1-LICENSE.md",
-          "sha256": "1ac0263302bfb8eedc54a10a44175b0df51419306d5bc1539bfd7a7da121bd08"
         }
       ]
     },
@@ -4159,19 +3862,6 @@
       ]
     },
     {
-      "name": "get-symbol-description",
-      "version": "1.1.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/get-symbol-description.git",
-      "notices": [
-        {
-          "file": "third-party/get-symbol-description-1.1.0-LICENSE",
-          "sha256": "e2560e002e13281578c75c850061d9255c33d16d732939e8c2db64c2506642fa"
-        }
-      ]
-    },
-    {
       "name": "getroot",
       "version": "1.0.0",
       "declaredLicense": "MIT",
@@ -4186,27 +3876,14 @@
     },
     {
       "name": "glob",
-      "version": "13.0.6",
+      "version": "14.0.9",
       "declaredLicense": "BlueOak-1.0.0",
       "scope": "installed-transitive",
       "repository": "git@github.com:isaacs/node-glob.git",
       "notices": [
         {
-          "file": "third-party/glob-13.0.6-LICENSE.md",
+          "file": "third-party/glob-14.0.9-LICENSE.md",
           "sha256": "a49c9ba464796f65b59fca3f1e6ca40912df1e859f575383223f7ec6c5baae09"
-        }
-      ]
-    },
-    {
-      "name": "glob",
-      "version": "7.2.3",
-      "declaredLicense": "ISC",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/isaacs/node-glob.git",
-      "notices": [
-        {
-          "file": "third-party/glob-7.2.3-LICENSE",
-          "sha256": "6236fa0b88a4a0cce3dda0367979491b2052b3c8d6b1c10b3668de083e86a7f0"
         }
       ]
     },
@@ -4284,19 +3961,6 @@
       "notices": []
     },
     {
-      "name": "has-bigints",
-      "version": "1.1.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/has-bigints.git",
-      "notices": [
-        {
-          "file": "third-party/has-bigints-1.1.0-LICENSE",
-          "sha256": "cfc3f455254c0af0655cc3ff46a41ed644b67599f6043346169d285bf2b3cf3b"
-        }
-      ]
-    },
-    {
       "name": "has-flag",
       "version": "4.0.0",
       "declaredLicense": "MIT",
@@ -4318,19 +3982,6 @@
       "notices": [
         {
           "file": "third-party/has-property-descriptors-1.0.2-LICENSE",
-          "sha256": "0f0ca96f50793990031ebc488a38f7292ff70bce8ab6a8e5eeda674abc32ccdf"
-        }
-      ]
-    },
-    {
-      "name": "has-proto",
-      "version": "1.2.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/has-proto.git",
-      "notices": [
-        {
-          "file": "third-party/has-proto-1.2.0-LICENSE",
           "sha256": "0f0ca96f50793990031ebc488a38f7292ff70bce8ab6a8e5eeda674abc32ccdf"
         }
       ]
@@ -4546,19 +4197,6 @@
       ]
     },
     {
-      "name": "inflight",
-      "version": "1.0.6",
-      "declaredLicense": "ISC",
-      "scope": "installed-transitive",
-      "repository": "https://github.com/npm/inflight.git",
-      "notices": [
-        {
-          "file": "third-party/inflight-1.0.6-LICENSE",
-          "sha256": "05dc4d785ac3a488676d3ed10e901b75ad89dafcc63f8e66610fd4a39cc5c7e8"
-        }
-      ]
-    },
-    {
       "name": "inherits",
       "version": "2.0.4",
       "declaredLicense": "ISC",
@@ -4585,110 +4223,6 @@
       ]
     },
     {
-      "name": "internal-slot",
-      "version": "1.1.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/internal-slot.git",
-      "notices": [
-        {
-          "file": "third-party/internal-slot-1.1.0-LICENSE",
-          "sha256": "cfc3f455254c0af0655cc3ff46a41ed644b67599f6043346169d285bf2b3cf3b"
-        }
-      ]
-    },
-    {
-      "name": "is-array-buffer",
-      "version": "3.0.5",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/is-array-buffer.git",
-      "notices": [
-        {
-          "file": "third-party/is-array-buffer-3.0.5-LICENSE",
-          "sha256": "b505862c2bf0b38f98a4629efe0d17fb87690cbd35a9f3ae95d2fd769d7cea23"
-        }
-      ]
-    },
-    {
-      "name": "is-async-function",
-      "version": "2.1.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/is-async-function.git",
-      "notices": [
-        {
-          "file": "third-party/is-async-function-2.1.1-LICENSE",
-          "sha256": "36571397680e083211d7968a24f46e31cb75df18d4c03fe48896ee1367119fe8"
-        }
-      ]
-    },
-    {
-      "name": "is-bigint",
-      "version": "1.1.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/is-bigint.git",
-      "notices": [
-        {
-          "file": "third-party/is-bigint-1.1.0-LICENSE",
-          "sha256": "971e376febf7afbcceab6857e243f2ccb3ea88f520b68c324af15a28171f5de3"
-        }
-      ]
-    },
-    {
-      "name": "is-boolean-object",
-      "version": "1.2.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/is-boolean-object.git",
-      "notices": [
-        {
-          "file": "third-party/is-boolean-object-1.2.2-LICENSE",
-          "sha256": "c61652db3d2808f667b48af0a358f0d85fd07ad4a0d0b1a50882dec3b764c522"
-        }
-      ]
-    },
-    {
-      "name": "is-callable",
-      "version": "1.2.7",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/is-callable.git",
-      "notices": [
-        {
-          "file": "third-party/is-callable-1.2.7-LICENSE",
-          "sha256": "c61652db3d2808f667b48af0a358f0d85fd07ad4a0d0b1a50882dec3b764c522"
-        }
-      ]
-    },
-    {
-      "name": "is-data-view",
-      "version": "1.0.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/is-data-view.git",
-      "notices": [
-        {
-          "file": "third-party/is-data-view-1.0.2-LICENSE",
-          "sha256": "166ffde0aa2773f509ba6edb3d0716602e076eb1cb1b21ae50b8262641af13b3"
-        }
-      ]
-    },
-    {
-      "name": "is-date-object",
-      "version": "1.1.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/is-date-object.git",
-      "notices": [
-        {
-          "file": "third-party/is-date-object-1.1.0-LICENSE",
-          "sha256": "c61652db3d2808f667b48af0a358f0d85fd07ad4a0d0b1a50882dec3b764c522"
-        }
-      ]
-    },
-    {
       "name": "is-docker",
       "version": "2.2.1",
       "declaredLicense": "MIT",
@@ -4698,32 +4232,6 @@
         {
           "file": "third-party/is-docker-2.2.1-license",
           "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
-        }
-      ]
-    },
-    {
-      "name": "is-document.all",
-      "version": "1.0.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/is-document.all.git",
-      "notices": [
-        {
-          "file": "third-party/is-document.all-1.0.0-LICENSE",
-          "sha256": "492328129d2df31681bd85ebc673ebadb6017bcbc7a494e2eaf475eefc0e6d24"
-        }
-      ]
-    },
-    {
-      "name": "is-finalizationregistry",
-      "version": "1.1.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/is-finalizationregistry.git",
-      "notices": [
-        {
-          "file": "third-party/is-finalizationregistry-1.1.1-LICENSE",
-          "sha256": "6d0917530cf3b3dca12c1ab7798e4d38ad0a6798ecc1bd27849a3048ba91d265"
         }
       ]
     },
@@ -4741,144 +4249,14 @@
       ]
     },
     {
-      "name": "is-generator-function",
-      "version": "1.1.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/is-generator-function.git",
-      "notices": [
-        {
-          "file": "third-party/is-generator-function-1.1.2-LICENSE",
-          "sha256": "dc0fe5a22d9336f345ee984f9bf56f11f22877a3aa5fd16a1db9a8ca0e23a5d1"
-        }
-      ]
-    },
-    {
-      "name": "is-map",
-      "version": "2.0.3",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/is-map.git",
-      "notices": [
-        {
-          "file": "third-party/is-map-2.0.3-LICENSE",
-          "sha256": "5a26e47b9d7020848f061bcad66f8e73cab95f529dab5c02588b21e57c4f876c"
-        }
-      ]
-    },
-    {
-      "name": "is-negative-zero",
-      "version": "2.0.3",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/is-negative-zero.git",
-      "notices": [
-        {
-          "file": "third-party/is-negative-zero-2.0.3-LICENSE",
-          "sha256": "dc0fe5a22d9336f345ee984f9bf56f11f22877a3aa5fd16a1db9a8ca0e23a5d1"
-        }
-      ]
-    },
-    {
-      "name": "is-number-object",
-      "version": "1.1.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/is-number-object.git",
-      "notices": [
-        {
-          "file": "third-party/is-number-object-1.1.1-LICENSE",
-          "sha256": "c61652db3d2808f667b48af0a358f0d85fd07ad4a0d0b1a50882dec3b764c522"
-        }
-      ]
-    },
-    {
-      "name": "is-regex",
-      "version": "1.2.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/is-regex.git",
-      "notices": [
-        {
-          "file": "third-party/is-regex-1.2.1-LICENSE",
-          "sha256": "dc0fe5a22d9336f345ee984f9bf56f11f22877a3aa5fd16a1db9a8ca0e23a5d1"
-        }
-      ]
-    },
-    {
-      "name": "is-set",
-      "version": "2.0.3",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/is-set.git",
-      "notices": [
-        {
-          "file": "third-party/is-set-2.0.3-LICENSE",
-          "sha256": "5a26e47b9d7020848f061bcad66f8e73cab95f529dab5c02588b21e57c4f876c"
-        }
-      ]
-    },
-    {
-      "name": "is-shared-array-buffer",
-      "version": "1.0.4",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/is-shared-array-buffer.git",
-      "notices": [
-        {
-          "file": "third-party/is-shared-array-buffer-1.0.4-LICENSE",
-          "sha256": "e2560e002e13281578c75c850061d9255c33d16d732939e8c2db64c2506642fa"
-        }
-      ]
-    },
-    {
-      "name": "is-string",
-      "version": "1.1.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/is-string.git",
-      "notices": [
-        {
-          "file": "third-party/is-string-1.1.1-LICENSE",
-          "sha256": "c61652db3d2808f667b48af0a358f0d85fd07ad4a0d0b1a50882dec3b764c522"
-        }
-      ]
-    },
-    {
-      "name": "is-symbol",
-      "version": "1.1.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/is-symbol.git",
-      "notices": [
-        {
-          "file": "third-party/is-symbol-1.1.1-LICENSE",
-          "sha256": "c61652db3d2808f667b48af0a358f0d85fd07ad4a0d0b1a50882dec3b764c522"
-        }
-      ]
-    },
-    {
-      "name": "is-typed-array",
-      "version": "1.1.15",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/is-typed-array.git",
-      "notices": [
-        {
-          "file": "third-party/is-typed-array-1.1.15-LICENSE",
-          "sha256": "c61652db3d2808f667b48af0a358f0d85fd07ad4a0d0b1a50882dec3b764c522"
-        }
-      ]
-    },
-    {
       "name": "is-unsafe",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "declaredLicense": "MIT",
       "scope": "installed-transitive",
       "repository": "https://github.com/NaturalIntelligence/is-unsafe",
       "notices": [
         {
-          "file": "third-party/is-unsafe-2.0.2-LICENSE",
+          "file": "third-party/is-unsafe-2.0.3-LICENSE",
           "sha256": "8e75fc0e776c62ccadb8178ece8d3daa9ba7601fb0a49b2dfb0ea9a7a5c0aa07"
         }
       ]
@@ -4893,45 +4271,6 @@
         {
           "file": "third-party/is-url-1.2.4-LICENSE-MIT",
           "sha256": "80957b522b0ea4ce24290953d74d818220c804d1f42cad02b8d7da1c12ce1fc1"
-        }
-      ]
-    },
-    {
-      "name": "is-weakmap",
-      "version": "2.0.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/is-weakmap.git",
-      "notices": [
-        {
-          "file": "third-party/is-weakmap-2.0.2-LICENSE",
-          "sha256": "5a26e47b9d7020848f061bcad66f8e73cab95f529dab5c02588b21e57c4f876c"
-        }
-      ]
-    },
-    {
-      "name": "is-weakref",
-      "version": "1.1.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/is-weakref.git",
-      "notices": [
-        {
-          "file": "third-party/is-weakref-1.1.1-LICENSE",
-          "sha256": "6d0917530cf3b3dca12c1ab7798e4d38ad0a6798ecc1bd27849a3048ba91d265"
-        }
-      ]
-    },
-    {
-      "name": "is-weakset",
-      "version": "2.0.4",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/is-weakset.git",
-      "notices": [
-        {
-          "file": "third-party/is-weakset-2.0.4-LICENSE",
-          "sha256": "5a26e47b9d7020848f061bcad66f8e73cab95f529dab5c02588b21e57c4f876c"
         }
       ]
     },
@@ -4955,19 +4294,6 @@
       "scope": "installed-transitive",
       "repository": "git://github.com/juliangruber/isarray.git",
       "notices": []
-    },
-    {
-      "name": "isarray",
-      "version": "2.0.5",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/juliangruber/isarray.git",
-      "notices": [
-        {
-          "file": "third-party/isarray-2.0.5-LICENSE",
-          "sha256": "68f12f6e2c33688699249c01d8f9623c534da20aa71989c57b061b7bc1676d14"
-        }
-      ]
     },
     {
       "name": "isbinaryfile",
@@ -5250,19 +4576,6 @@
         {
           "file": "third-party/linkifyjs-4.3.3-LICENSE",
           "sha256": "58e6f3677452cca096ce5328ebf7de37a1406bbeeb2f263c1b2ededc8c7d0228"
-        }
-      ]
-    },
-    {
-      "name": "listenercount",
-      "version": "1.0.1",
-      "declaredLicense": "ISC",
-      "scope": "installed-transitive",
-      "repository": "git@github.com:jden/node-listenercount.git",
-      "notices": [
-        {
-          "file": "third-party/listenercount-1.0.1-LICENSE.md",
-          "sha256": "a0071c9694f9d2813c586364281e42132539bebe451e31c19bb03f180db1ef04"
         }
       ]
     },
@@ -5671,13 +4984,13 @@
     },
     {
       "name": "minimatch",
-      "version": "10.2.6",
+      "version": "11.0.19",
       "declaredLicense": "BlueOak-1.0.0",
       "scope": "installed-transitive",
-      "repository": "git@github.com:isaacs/minimatch",
+      "repository": "git+ssh://git@github.com/isaacs/minimatch.git",
       "notices": [
         {
-          "file": "third-party/minimatch-10.2.6-LICENSE.md",
+          "file": "third-party/minimatch-11.0.19-LICENSE.md",
           "sha256": "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901"
         }
       ]
@@ -5709,19 +5022,6 @@
       ]
     },
     {
-      "name": "minimatch",
-      "version": "9.0.9",
-      "declaredLicense": "ISC",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/isaacs/minimatch.git",
-      "notices": [
-        {
-          "file": "third-party/minimatch-9.0.9-LICENSE",
-          "sha256": "d11323827fa4edeaafc437cc5b91b6971b335f0127efeeb42bf5122fe8657e8f"
-        }
-      ]
-    },
-    {
       "name": "minimist",
       "version": "1.2.8",
       "declaredLicense": "MIT",
@@ -5744,19 +5044,6 @@
         {
           "file": "third-party/minipass-7.1.3-LICENSE.md",
           "sha256": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
-        }
-      ]
-    },
-    {
-      "name": "minizlib",
-      "version": "3.1.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/isaacs/minizlib.git",
-      "notices": [
-        {
-          "file": "third-party/minizlib-3.1.0-LICENSE",
-          "sha256": "df05697a04b8997c79d423930534e59cc18828f6e22d0c8c2d62fcbea1c4f50b"
         }
       ]
     },
@@ -5985,19 +5272,6 @@
       ]
     },
     {
-      "name": "object-inspect",
-      "version": "1.13.4",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/object-inspect.git",
-      "notices": [
-        {
-          "file": "third-party/object-inspect-1.13.4-LICENSE",
-          "sha256": "bd40cc437e28a3ad7bef2ad34e6b72e757b182e67bda1acadbab4ef0476f8232"
-        }
-      ]
-    },
-    {
       "name": "object-keys",
       "version": "1.1.1",
       "declaredLicense": "MIT",
@@ -6007,19 +5281,6 @@
         {
           "file": "third-party/object-keys-1.1.1-LICENSE",
           "sha256": "5640e5cbe2e9f57f6ccfdd8dbfbeadb875495bdbcb69d2666ce3177ccd0942e4"
-        }
-      ]
-    },
-    {
-      "name": "object.assign",
-      "version": "4.1.7",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/ljharb/object.assign.git",
-      "notices": [
-        {
-          "file": "third-party/object.assign-4.1.7-LICENSE",
-          "sha256": "a596744eec6b05682ed972bf93937668bbc8da2caed93fbf6510389de019b5c0"
         }
       ]
     },
@@ -6105,19 +5366,6 @@
       ]
     },
     {
-      "name": "own-keys",
-      "version": "1.0.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/own-keys.git",
-      "notices": [
-        {
-          "file": "third-party/own-keys-1.0.2-LICENSE",
-          "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
-        }
-      ]
-    },
-    {
       "name": "p-cancelable",
       "version": "2.1.1",
       "declaredLicense": "MIT",
@@ -6183,19 +5431,6 @@
       ]
     },
     {
-      "name": "path-is-absolute",
-      "version": "1.0.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "sindresorhus/path-is-absolute",
-      "notices": [
-        {
-          "file": "third-party/path-is-absolute-1.0.1-license",
-          "sha256": "6fb9754611c20f6649f68805e8c990e83261f29316e29de9e6cedae607b8634c"
-        }
-      ]
-    },
-    {
       "name": "path-key",
       "version": "3.1.1",
       "declaredLicense": "MIT",
@@ -6210,13 +5445,13 @@
     },
     {
       "name": "path-scurry",
-      "version": "2.0.2",
+      "version": "3.0.3",
       "declaredLicense": "BlueOak-1.0.0",
       "scope": "installed-transitive",
       "repository": "git+https://github.com/isaacs/path-scurry",
       "notices": [
         {
-          "file": "third-party/path-scurry-2.0.2-LICENSE.md",
+          "file": "third-party/path-scurry-3.0.3-LICENSE.md",
           "sha256": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
         }
       ]
@@ -6348,19 +5583,6 @@
         {
           "file": "third-party/plist-3.1.1-LICENSE",
           "sha256": "3677dc86e6e5f119b500c308cc24cf533e2eb44c41050ea64584e049e5b70161"
-        }
-      ]
-    },
-    {
-      "name": "possible-typed-array-names",
-      "version": "1.1.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/possible-typed-array-names.git",
-      "notices": [
-        {
-          "file": "third-party/possible-typed-array-names-1.1.0-LICENSE",
-          "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
         }
       ]
     },
@@ -6802,19 +6024,6 @@
       ]
     },
     {
-      "name": "reflect.getprototypeof",
-      "version": "1.0.10",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/es-shims/Reflect.getPrototypeOf.git",
-      "notices": [
-        {
-          "file": "third-party/reflect.getprototypeof-1.0.10-LICENSE",
-          "sha256": "d6151cc698dc6a772e5b448069270a095488f3962aef0b11e78974e1e1587082"
-        }
-      ]
-    },
-    {
       "name": "regenerator-runtime",
       "version": "0.13.11",
       "declaredLicense": "MIT",
@@ -6850,19 +6059,6 @@
         {
           "file": "third-party/regexp-to-ast-0.4.0-LICENSE",
           "sha256": "ffdfd706a54ae16965504e916e4e236bc76bcd1573c6f88045daec6c1fed64c5"
-        }
-      ]
-    },
-    {
-      "name": "regexp.prototype.flags",
-      "version": "1.5.4",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/es-shims/RegExp.prototype.flags.git",
-      "notices": [
-        {
-          "file": "third-party/regexp.prototype.flags-1.5.4-LICENSE",
-          "sha256": "9616325393b574ca774a0409b95b05cb0f640393513f72da00c5e3191de4a1ea"
         }
       ]
     },
@@ -7010,19 +6206,6 @@
       ]
     },
     {
-      "name": "safe-array-concat",
-      "version": "1.1.4",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/safe-array-concat.git",
-      "notices": [
-        {
-          "file": "third-party/safe-array-concat-1.1.4-LICENSE",
-          "sha256": "b41d08bc3624d8c436fc80237d73ebb361985a67f4504bbcd703e5ca2b27254c"
-        }
-      ]
-    },
-    {
       "name": "safe-buffer",
       "version": "5.1.2",
       "declaredLicense": "MIT",
@@ -7045,32 +6228,6 @@
         {
           "file": "third-party/safe-buffer-5.2.1-LICENSE",
           "sha256": "c7cc929b57080f4b9d0c6cf57669f0463fc5b39906344dfc8d3bc43426b30eac"
-        }
-      ]
-    },
-    {
-      "name": "safe-push-apply",
-      "version": "1.0.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/safe-push-apply.git",
-      "notices": [
-        {
-          "file": "third-party/safe-push-apply-1.0.0-LICENSE",
-          "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
-        }
-      ]
-    },
-    {
-      "name": "safe-regex-test",
-      "version": "1.1.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/safe-regex-test.git",
-      "notices": [
-        {
-          "file": "third-party/safe-regex-test-1.1.0-LICENSE",
-          "sha256": "d90bf0a089da4cf43d644ed240a0b3825dcdb705e64e38371d56995a4cc9e4c5"
         }
       ]
     },
@@ -7140,52 +6297,39 @@
     },
     {
       "name": "semver",
-      "version": "5.7.2",
-      "declaredLicense": "ISC",
-      "scope": "installed-transitive",
-      "repository": "https://github.com/npm/node-semver.git",
-      "notices": [
-        {
-          "file": "third-party/semver-5.7.2-LICENSE",
-          "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
-        }
-      ]
-    },
-    {
-      "name": "semver",
-      "version": "6.3.1",
-      "declaredLicense": "ISC",
-      "scope": "installed-transitive",
-      "repository": "https://github.com/npm/node-semver.git",
-      "notices": [
-        {
-          "file": "third-party/semver-6.3.1-LICENSE",
-          "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
-        }
-      ]
-    },
-    {
-      "name": "semver",
-      "version": "7.7.4",
+      "version": "5.7.3",
       "declaredLicense": "ISC",
       "scope": "installed-transitive",
       "repository": "git+https://github.com/npm/node-semver.git",
       "notices": [
         {
-          "file": "third-party/semver-7.7.4-LICENSE",
+          "file": "third-party/semver-5.7.3-LICENSE",
           "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
         }
       ]
     },
     {
       "name": "semver",
-      "version": "7.8.5",
+      "version": "6.3.2",
       "declaredLicense": "ISC",
       "scope": "installed-transitive",
       "repository": "git+https://github.com/npm/node-semver.git",
       "notices": [
         {
-          "file": "third-party/semver-7.8.5-LICENSE",
+          "file": "third-party/semver-6.3.2-LICENSE",
+          "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+        }
+      ]
+    },
+    {
+      "name": "semver",
+      "version": "7.8.6",
+      "declaredLicense": "ISC",
+      "scope": "installed-transitive",
+      "repository": "git+https://github.com/npm/node-semver.git",
+      "notices": [
+        {
+          "file": "third-party/semver-7.8.6-LICENSE",
           "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
         }
       ]
@@ -7200,45 +6344,6 @@
         {
           "file": "third-party/serialize-error-8.1.0-license",
           "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
-        }
-      ]
-    },
-    {
-      "name": "set-function-length",
-      "version": "1.2.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/set-function-length.git",
-      "notices": [
-        {
-          "file": "third-party/set-function-length-1.2.2-LICENSE",
-          "sha256": "bf9b0d665be2a689851eea667ca9f42066ea1d903b38349c51e6a44b2577680a"
-        }
-      ]
-    },
-    {
-      "name": "set-function-name",
-      "version": "2.0.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/set-function-name.git",
-      "notices": [
-        {
-          "file": "third-party/set-function-name-2.0.2-LICENSE",
-          "sha256": "bf9b0d665be2a689851eea667ca9f42066ea1d903b38349c51e6a44b2577680a"
-        }
-      ]
-    },
-    {
-      "name": "set-proto",
-      "version": "1.0.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/set-proto.git",
-      "notices": [
-        {
-          "file": "third-party/set-proto-1.0.0-LICENSE",
-          "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
         }
       ]
     },
@@ -7278,58 +6383,6 @@
         {
           "file": "third-party/shebang-regex-3.0.0-license",
           "sha256": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
-        }
-      ]
-    },
-    {
-      "name": "side-channel",
-      "version": "1.1.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/side-channel.git",
-      "notices": [
-        {
-          "file": "third-party/side-channel-1.1.1-LICENSE",
-          "sha256": "cfc3f455254c0af0655cc3ff46a41ed644b67599f6043346169d285bf2b3cf3b"
-        }
-      ]
-    },
-    {
-      "name": "side-channel-list",
-      "version": "1.0.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/side-channel-list.git",
-      "notices": [
-        {
-          "file": "third-party/side-channel-list-1.0.1-LICENSE",
-          "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
-        }
-      ]
-    },
-    {
-      "name": "side-channel-map",
-      "version": "1.0.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/side-channel-map.git",
-      "notices": [
-        {
-          "file": "third-party/side-channel-map-1.0.1-LICENSE",
-          "sha256": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
-        }
-      ]
-    },
-    {
-      "name": "side-channel-weakmap",
-      "version": "1.0.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/side-channel-weakmap.git",
-      "notices": [
-        {
-          "file": "third-party/side-channel-weakmap-1.0.2-LICENSE",
-          "sha256": "cfc3f455254c0af0655cc3ff46a41ed644b67599f6043346169d285bf2b3cf3b"
         }
       ]
     },
@@ -7490,19 +6543,6 @@
       ]
     },
     {
-      "name": "stop-iteration-iterator",
-      "version": "1.1.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/stop-iteration-iterator.git",
-      "notices": [
-        {
-          "file": "third-party/stop-iteration-iterator-1.1.0-LICENSE",
-          "sha256": "b41d08bc3624d8c436fc80237d73ebb361985a67f4504bbcd703e5ca2b27254c"
-        }
-      ]
-    },
-    {
       "name": "stream-buffers",
       "version": "2.2.0",
       "declaredLicense": "Unlicense",
@@ -7550,45 +6590,6 @@
       ]
     },
     {
-      "name": "string.prototype.trim",
-      "version": "1.2.11",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/es-shims/String.prototype.trim.git",
-      "notices": [
-        {
-          "file": "third-party/string.prototype.trim-1.2.11-LICENSE",
-          "sha256": "c16d06f1808d8d8c6ec0f6b6fb7e951126c46730fbb67320863a81f8aa8ca033"
-        }
-      ]
-    },
-    {
-      "name": "string.prototype.trimend",
-      "version": "1.0.10",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/es-shims/String.prototype.trimEnd.git",
-      "notices": [
-        {
-          "file": "third-party/string.prototype.trimend-1.0.10-LICENSE",
-          "sha256": "a5e49293b629194f16e08c965807b34a4a8f45aa2735658a3b0e3c1478a34b30"
-        }
-      ]
-    },
-    {
-      "name": "string.prototype.trimstart",
-      "version": "1.0.8",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/es-shims/String.prototype.trimStart.git",
-      "notices": [
-        {
-          "file": "third-party/string.prototype.trimstart-1.0.8-LICENSE",
-          "sha256": "a5e49293b629194f16e08c965807b34a4a8f45aa2735658a3b0e3c1478a34b30"
-        }
-      ]
-    },
-    {
       "name": "strip-ansi",
       "version": "6.0.1",
       "declaredLicense": "MIT",
@@ -7603,13 +6604,13 @@
     },
     {
       "name": "strnum",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "declaredLicense": "MIT",
       "scope": "installed-transitive",
       "repository": "https://github.com/NaturalIntelligence/strnum",
       "notices": [
         {
-          "file": "third-party/strnum-2.5.0-LICENSE",
+          "file": "third-party/strnum-2.5.1-LICENSE",
           "sha256": "2aa16be0f4fad003a352a955a43314e9d1d8deef7034060a82ac9c49f32b81e2"
         }
       ]
@@ -7642,13 +6643,13 @@
     },
     {
       "name": "tar",
-      "version": "7.5.22",
+      "version": "8.1.10",
       "declaredLicense": "BlueOak-1.0.0",
       "scope": "installed-transitive",
-      "repository": "https://github.com/isaacs/node-tar.git",
+      "repository": "git+https://github.com/isaacs/node-tar.git",
       "notices": [
         {
-          "file": "third-party/tar-7.5.22-LICENSE.md",
+          "file": "third-party/tar-8.1.10-LICENSE.md",
           "sha256": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
         }
       ]
@@ -7808,19 +6809,6 @@
       "notices": []
     },
     {
-      "name": "traverse",
-      "version": "0.3.10",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/ljharb/js-traverse.git",
-      "notices": [
-        {
-          "file": "third-party/traverse-0.3.10-LICENSE",
-          "sha256": "50810ca34b3c662b51f54cdf2ba6bfa346f5528cc2af4001716092a55c397c28"
-        }
-      ]
-    },
-    {
       "name": "tree-kill",
       "version": "1.2.2",
       "declaredLicense": "MIT",
@@ -7907,71 +6895,6 @@
       ]
     },
     {
-      "name": "typed-array-buffer",
-      "version": "1.0.3",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/typed-array-buffer.git",
-      "notices": [
-        {
-          "file": "third-party/typed-array-buffer-1.0.3-LICENSE",
-          "sha256": "b41d08bc3624d8c436fc80237d73ebb361985a67f4504bbcd703e5ca2b27254c"
-        }
-      ]
-    },
-    {
-      "name": "typed-array-byte-length",
-      "version": "1.0.3",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/typed-array-byte-length.git",
-      "notices": [
-        {
-          "file": "third-party/typed-array-byte-length-1.0.3-LICENSE",
-          "sha256": "6d0917530cf3b3dca12c1ab7798e4d38ad0a6798ecc1bd27849a3048ba91d265"
-        }
-      ]
-    },
-    {
-      "name": "typed-array-byte-offset",
-      "version": "1.0.5",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/typed-array-byte-offset.git",
-      "notices": [
-        {
-          "file": "third-party/typed-array-byte-offset-1.0.5-LICENSE",
-          "sha256": "6d0917530cf3b3dca12c1ab7798e4d38ad0a6798ecc1bd27849a3048ba91d265"
-        }
-      ]
-    },
-    {
-      "name": "typed-array-length",
-      "version": "1.0.8",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/typed-array-length.git",
-      "notices": [
-        {
-          "file": "third-party/typed-array-length-1.0.8-LICENSE",
-          "sha256": "6d0917530cf3b3dca12c1ab7798e4d38ad0a6798ecc1bd27849a3048ba91d265"
-        }
-      ]
-    },
-    {
-      "name": "typedarray.prototype.slice",
-      "version": "1.0.6",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/es-shims/TypedArray.prototype.slice.git",
-      "notices": [
-        {
-          "file": "third-party/typedarray.prototype.slice-1.0.6-LICENSE",
-          "sha256": "a6c1514885935d6b699b7e6c1ab22e9312189a75a4e937d83f20749a67d0dbe7"
-        }
-      ]
-    },
-    {
       "name": "typescript",
       "version": "5.8.3",
       "declaredLicense": "Apache-2.0",
@@ -7993,40 +6916,27 @@
       "notices": []
     },
     {
-      "name": "unbox-primitive",
-      "version": "1.1.0",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/ljharb/unbox-primitive.git",
-      "notices": [
-        {
-          "file": "third-party/unbox-primitive-1.1.0-LICENSE",
-          "sha256": "cfc3f455254c0af0655cc3ff46a41ed644b67599f6043346169d285bf2b3cf3b"
-        }
-      ]
-    },
-    {
       "name": "undici",
-      "version": "6.29.0",
+      "version": "6.29.2",
       "declaredLicense": "MIT",
       "scope": "installed-transitive",
       "repository": "git+https://github.com/nodejs/undici.git",
       "notices": [
         {
-          "file": "third-party/undici-6.29.0-LICENSE",
+          "file": "third-party/undici-6.29.2-LICENSE",
           "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27"
         }
       ]
     },
     {
       "name": "undici",
-      "version": "7.30.0",
+      "version": "7.30.5",
       "declaredLicense": "MIT",
       "scope": "installed-transitive",
       "repository": "git+https://github.com/nodejs/undici.git",
       "notices": [
         {
-          "file": "third-party/undici-7.30.0-LICENSE",
+          "file": "third-party/undici-7.30.5-LICENSE",
           "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27"
         }
       ]
@@ -8119,19 +7029,6 @@
         {
           "file": "third-party/untildify-4.0.0-license",
           "sha256": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
-        }
-      ]
-    },
-    {
-      "name": "unzipper",
-      "version": "0.10.14",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "https://github.com/ZJONSSON/node-unzipper.git",
-      "notices": [
-        {
-          "file": "third-party/unzipper-0.10.14-LICENSE",
-          "sha256": "b9e9abeaf8b92573dc28915d4948dbce30d55b30c688d109898b35e6105c4215"
         }
       ]
     },
@@ -8232,13 +7129,13 @@
     },
     {
       "name": "vite",
-      "version": "7.3.7",
+      "version": "7.3.8",
       "declaredLicense": "MIT",
       "scope": "direct-tooling",
       "repository": "git+https://github.com/vitejs/vite.git",
       "notices": [
         {
-          "file": "third-party/vite-7.3.7-LICENSE.md",
+          "file": "third-party/vite-7.3.8-LICENSE.md",
           "sha256": "a77a1c089806b39ad339535bdf3677f636c91d96693e8ad7b11fe733f650ea64"
         }
       ]
@@ -8344,58 +7241,6 @@
         {
           "file": "third-party/which-6.0.1-LICENSE",
           "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
-        }
-      ]
-    },
-    {
-      "name": "which-boxed-primitive",
-      "version": "1.1.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/which-boxed-primitive.git",
-      "notices": [
-        {
-          "file": "third-party/which-boxed-primitive-1.1.1-LICENSE",
-          "sha256": "cfc3f455254c0af0655cc3ff46a41ed644b67599f6043346169d285bf2b3cf3b"
-        }
-      ]
-    },
-    {
-      "name": "which-builtin-type",
-      "version": "1.2.1",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/which-builtin-type.git",
-      "notices": [
-        {
-          "file": "third-party/which-builtin-type-1.2.1-LICENSE",
-          "sha256": "bfc4406bbf7f0bc110196312ce26471bcc7c47666949ef6a42fa500cfcb4173a"
-        }
-      ]
-    },
-    {
-      "name": "which-collection",
-      "version": "1.0.2",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/inspect-js/which-collection.git",
-      "notices": [
-        {
-          "file": "third-party/which-collection-1.0.2-LICENSE",
-          "sha256": "5a26e47b9d7020848f061bcad66f8e73cab95f529dab5c02588b21e57c4f876c"
-        }
-      ]
-    },
-    {
-      "name": "which-typed-array",
-      "version": "1.1.24",
-      "declaredLicense": "MIT",
-      "scope": "installed-transitive",
-      "repository": "git://github.com/inspect-js/which-typed-array.git",
-      "notices": [
-        {
-          "file": "third-party/which-typed-array-1.1.24-LICENSE",
-          "sha256": "c61652db3d2808f667b48af0a358f0d85fd07ad4a0d0b1a50882dec3b764c522"
         }
       ]
     },
@@ -8582,19 +7427,6 @@
         {
           "file": "third-party/yallist-4.0.0-LICENSE",
           "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
-        }
-      ]
-    },
-    {
-      "name": "yallist",
-      "version": "5.0.0",
-      "declaredLicense": "BlueOak-1.0.0",
-      "scope": "installed-transitive",
-      "repository": "git+https://github.com/isaacs/yallist.git",
-      "notices": [
-        {
-          "file": "third-party/yallist-5.0.0-LICENSE.md",
-          "sha256": "a49c9ba464796f65b59fca3f1e6ca40912df1e859f575383223f7ec6c5baae09"
         }
       ]
     },

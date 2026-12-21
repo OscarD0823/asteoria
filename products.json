@@ -2,7 +2,7 @@
   "pdf": {
     "name": "Auralis Folio",
     "siteSlug": "auralis-folio",
-    "version": "8.0.0",
+    "version": "8.0.1",
     "description": "Editor PDF local y privado",
     "channel": "beta"
   },
@@ -44,7 +44,7 @@
   "architecture": {
     "name": "Auralis Atlas",
     "siteSlug": "auralis-atlas",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "description": "CAD, arquitectura y espacios en 3D",
     "channel": "beta"
   },
@@ -58,7 +58,7 @@
   "prisma": {
     "name": "Auralis",
     "siteSlug": "auralis",
-    "version": "3.0.1",
+    "version": "3.0.2",
     "description": "Una nueva luz para tus ideas",
     "channel": "beta"
   }
