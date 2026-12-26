@@ -18,7 +18,8 @@ const sheets = process.env.VITE_PRODUCT === "sheets";
 const products=JSON.parse(readFileSync('products.json','utf8'));
 const kind=process.env.VITE_PRODUCT&&products[process.env.VITE_PRODUCT]?process.env.VITE_PRODUCT:'pdf';
 const appVersion=products[kind].version;
-const releaseTag = 'v'+appVersion;
+const nativeVersion=products[kind].nativeVersion;
+const releaseTag = 'v'+nativeVersion;
 const assetName=products[kind].name.replaceAll(' ','-');
 const suiteFeatures=Object.fromEntries(Object.keys(products).map(kind=>[kind,[
  'Auralis BETA: nueva identidad, iconos y formatos propios; lectura de proyectos anteriores',
@@ -35,7 +36,8 @@ writeFileSync(
   "public/version.json",
   JSON.stringify(
     {
-      version: appVersion,
+      version: nativeVersion,
+      webVersion: appVersion,
       channel:'beta',
       releaseUrl: release + "tag/" + releaseTag,
       androidUrl:
@@ -45,7 +47,7 @@ writeFileSync(
         "/" +
         assetName +
         "-" +
-        appVersion +
+        nativeVersion +
         "-Android.apk",
       windowsUrl:
         release +
@@ -54,7 +56,7 @@ writeFileSync(
         "/" +
         assetName +
         "-" +
-        appVersion +
+        nativeVersion +
         "-Windows-Setup.exe",
       features: suiteFeatures[kind] ?? (sheets
         ? [

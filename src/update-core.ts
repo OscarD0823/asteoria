@@ -1,5 +1,6 @@
 export type ReleaseInfo = {
   version: string;
+  webVersion?: string;
   releaseUrl: string;
   androidUrl: string;
   windowsUrl: string;
@@ -8,6 +9,9 @@ export type ReleaseInfo = {
 import { distributionProduct as product } from "./product";
 export const updateUrl = product.website + "version.json";
 export const releaseBase = product.repository+"/releases/";
+export function releaseVersion(release: ReleaseInfo, native: boolean): string {
+  return native ? release.version : (release.webVersion ?? release.version);
+}
 export function newerVersion(candidate: string, current: string): boolean {
   if (
     !/^\d{1,4}\.\d{1,4}\.\d{1,4}$/.test(candidate) ||
@@ -23,7 +27,14 @@ export function newerVersion(candidate: string, current: string): boolean {
 }
 export function validateRelease(value: unknown): ReleaseInfo {
   const r = value as ReleaseInfo;
-  if (!r || !/^\d{1,4}\.\d{1,4}\.\d{1,4}$/.test(r.version))
+  const versionPattern = /^\d{1,4}\.\d{1,4}\.\d{1,4}$/;
+  if (
+    !r ||
+    typeof r.version !== "string" ||
+    !versionPattern.test(r.version) ||
+    (r.webVersion !== undefined &&
+      (typeof r.webVersion !== "string" || !versionPattern.test(r.webVersion)))
+  )
     throw new Error("La información de versión no es válida.");
   const tag = product.tagPrefix + r.version;
   if (
@@ -53,8 +64,9 @@ export function validateRelease(value: unknown): ReleaseInfo {
     throw new Error("Los enlaces de actualización no son válidos.");
   return r;
 }
-export async function checkRelease(signal?: AbortSignal): Promise<ReleaseInfo> {
-  const response = await fetch(updateUrl, {
+export async function checkRelease(native: boolean, signal?: AbortSignal): Promise<ReleaseInfo> {
+  const url = native ? updateUrl : new URL("version.json", document.baseURI);
+  const response = await fetch(url, {
     method: "GET",
     cache: "no-store",
     credentials: "omit",

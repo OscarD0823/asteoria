@@ -3,6 +3,7 @@
     "name": "Auralis Folio",
     "siteSlug": "auralis-folio",
     "version": "8.0.1",
+    "nativeVersion": "8.0.1",
     "description": "Editor PDF local y privado",
     "channel": "beta"
   },
@@ -10,6 +11,7 @@
     "name": "Auralis Scribe",
     "siteSlug": "auralis-scribe",
     "version": "3.0.0",
+    "nativeVersion": "3.0.0",
     "description": "Documentos, escritura y trabajos académicos",
     "channel": "beta"
   },
@@ -17,6 +19,7 @@
     "name": "Auralis Orbit",
     "siteSlug": "auralis-orbit",
     "version": "2.0.0",
+    "nativeVersion": "2.0.0",
     "description": "Hojas de cálculo, fórmulas y datos",
     "channel": "beta"
   },
@@ -24,6 +27,7 @@
     "name": "Auralis Nova",
     "siteSlug": "auralis-nova",
     "version": "2.0.0",
+    "nativeVersion": "2.0.0",
     "description": "Presentaciones para compartir tus ideas",
     "channel": "beta"
   },
@@ -31,6 +35,7 @@
     "name": "Auralis Nexus",
     "siteSlug": "auralis-nexus",
     "version": "2.0.0",
+    "nativeVersion": "2.0.0",
     "description": "Bases de datos, tablas y consultas locales",
     "channel": "beta"
   },
@@ -38,6 +43,7 @@
     "name": "Auralis Canvas",
     "siteSlug": "auralis-canvas",
     "version": "2.0.0",
+    "nativeVersion": "2.0.0",
     "description": "Diseño editorial y publicaciones",
     "channel": "beta"
   },
@@ -45,6 +51,7 @@
     "name": "Auralis Atlas",
     "siteSlug": "auralis-atlas",
     "version": "0.4.1",
+    "nativeVersion": "0.4.1",
     "description": "CAD, arquitectura y espacios en 3D",
     "channel": "beta"
   },
@@ -52,6 +59,7 @@
     "name": "Auralis Lore",
     "siteSlug": "auralis-lore",
     "version": "2.0.0",
+    "nativeVersion": "2.0.0",
     "description": "Historias, personajes, familias y audiolibros locales",
     "channel": "beta"
   },
@@ -59,6 +67,7 @@
     "name": "Auralis",
     "siteSlug": "auralis",
     "version": "3.0.2",
+    "nativeVersion": "3.0.1",
     "description": "Una nueva luz para tus ideas",
     "channel": "beta"
   }

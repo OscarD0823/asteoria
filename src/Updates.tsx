@@ -7,6 +7,7 @@ import {appUpdateReady, subscribeAppUpdates} from './install-support';
 import {
   checkRelease,
   newerVersion,
+  releaseVersion,
   releaseBase,
   type ReleaseInfo,
 } from "./update-core";
@@ -34,6 +35,8 @@ export function Updates({
     [checking, setChecking] = useState(false),
     [ready, setReady] = useState(appUpdateReady),
     [updating, setUpdating] = useState(false);
+  const native =
+    Capacitor.isNativePlatform() || ["prisma:", "prisma-architecture:"].includes(location.protocol);
   const checkingRef = useRef(false),
     restart = useRef(false),
     save = useRef(beforeReload),
@@ -47,11 +50,11 @@ export function Updates({
     setChecking(true);
     if (manual) setStatus("Comprobando versión…");
     try {
-      const r = await checkRelease();
+      const r = await checkRelease(native);
       setRelease(r);
       if (manual)
         setStatus(
-          newerVersion(r.version, product.version)
+          newerVersion(releaseVersion(r, native), product.version)
             ? "Hay una versión nueva."
             : "Tienes la versión más reciente.",
         );
@@ -138,9 +141,7 @@ export function Updates({
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
   }, [open]);
-  const native =
-      Capacitor.isNativePlatform() || ["prisma:","prisma-architecture:"].includes(location.protocol),
-    newer = release && newerVersion(release.version, product.version);
+  const newer = release && newerVersion(releaseVersion(release, native), product.version);
   const install = async () => {
     try {
       if (native && release) {
@@ -253,7 +254,7 @@ export function Updates({
               </p>
               {newer && (
                 <div className="release-news">
-                  <strong>Versión {release.version}</strong>
+                  <strong>Versión {releaseVersion(release, native)}</strong>
                   <ul>
                     {release.features.map((f) => (
                       <li key={f}>{f}</li>
@@ -311,11 +312,7 @@ export function Updates({
                   </button>
                 )}
                 <a
-                  href={
-                    release?.releaseUrl ??
-                    releaseBase +
-                      ('tag/' + product.tagPrefix + product.version)
-                  }
+                  href={release?.releaseUrl ?? releaseBase}
                   target="_blank"
                   rel="noreferrer"
                 >
