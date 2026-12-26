@@ -53,7 +53,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          repository: OscarD0823/auralis
+          repository: OscarD0823/asteoria
           ref: ${{ needs.check.outputs.root }}
       - uses: actions/setup-node@v6
         with:
